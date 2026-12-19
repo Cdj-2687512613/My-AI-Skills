@@ -1,0 +1,6 @@
+interface:
+  display_name: "中文业务需求访谈"
+  short_description: "分轮确认业务范围、指标口径、预算风险和验收标准，整理可执行的需求文档"
+  default_prompt: "请用 $grill-business 帮我梳理业务需求，先提问再整理方案。"
+policy:
+  allow_implicit_invocation: false
