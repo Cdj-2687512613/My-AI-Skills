@@ -1,7 +1,7 @@
 ---
 name: grill-me
 description: A relentless interview to sharpen a plan or design.
-disable-model-invocation: true
 ---
 
-Call the Skill tool with "grilling".
+Read the installed grilling/SKILL.md and follow its interview workflow in the language of the user.
+
